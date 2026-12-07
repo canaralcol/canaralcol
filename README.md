@@ -4,6 +4,15 @@
 
 Araç kontrol modülleri, OEM donanım entegrasyonu ve mikrodenetleyici tabanlı prototipleme üzerine çalışıyorum.
 
+## Gamma Elektronik
+
+Gamma Elektronik, 1994’te kurulan ve Ordu’da faaliyet gösteren bir oto elektronik atölyesi.
+
+- **Arıza teşhisi ve modül onarımı** — Motor kontrol üniteleri (ECU), BSI/BCM modülleri ve gösterge panelleri.
+- **Araç içi multimedya** — Apple CarPlay ve Android Auto aktivasyonu, multimedya ve konfor özelliklerinin kodlanması.
+
+[Gamma Elektronik’in hizmetlerini incele](https://gammaelektronik.com/services/)
+
 ## Teknik odak
 
 - **Araç elektroniği** — Arıza teşhisi, kontrol modülleri ve araç içi haberleşme.
