@@ -1,15 +1,15 @@
-![Can Aral · Otomotiv elektroniği ve gömülü sistemler](./profile-cover.svg)
+# Can Aral
 
-## Hakkımda · About
+**Otomotiv elektroniği ve gömülü sistemler**
 
-Otomotiv elektroniğinde araç arıza teşhisi ve OEM retrofit üzerine çalışıyorum. Gömülü sistemlerde Arduino ve ESP32 ile donanım prototipleri geliştiriyorum.
+Araç kontrol modülleri, OEM donanım entegrasyonu ve mikrodenetleyici tabanlı prototipleme üzerine çalışıyorum.
 
-*My focus is automotive diagnostics, OEM retrofits, and embedded hardware prototyping with Arduino and ESP32.*
+## Teknik odak
 
-## Çalışma alanları · Focus areas
+- **Araç elektroniği** — Arıza teşhisi, kontrol modülleri ve araç içi haberleşme.
+- **OEM retrofit** — Mevcut araç sistemleriyle donanım uyumluluğu ve entegrasyon.
+- **Gömülü donanım** — Arduino ve ESP32 ile prototipleme ve tezgâh denemeleri.
 
-| Alan · Area | Çalışma başlıkları · Topics |
-| --- | --- |
-| **Araç arıza teşhisi** · Vehicle diagnostics | Arıza kodlarını ve canlı verileri yorumlama, elektronik kontrol modüllerinin davranışını inceleme. |
-| **OEM retrofit** | Orijinal donanımın araçla uyumluluğunu değerlendirme ve araç içi sistem entegrasyonu. |
-| **Gömülü sistemler** · Embedded systems | Arduino ve ESP32 ile sensör, giriş/çıkış ve prototip denemeleri. |
+---
+
+*Automotive electronics, OEM retrofit, and embedded hardware prototyping.*
