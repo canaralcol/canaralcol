@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="280" viewBox="0 0 1120 280" role="img" aria-labelledby="title description">
+  <title id="title">Can Aral · Otomotiv elektroniği ve gömülü sistemler</title>
+  <desc id="description">Koyu lacivert zemin üzerinde bir kontrol modülü, devre izleri ve osiloskop sinyali.</desc>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#0b1424"/>
+      <stop offset="1" stop-color="#14273c"/>
+    </linearGradient>
+    <linearGradient id="signal" x2="1" y2="0" gradientUnits="objectBoundingBox">
+      <stop stop-color="#68ebd0"/>
+      <stop offset="1" stop-color="#70bfff"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#9bb9d4" stroke-opacity=".15"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1120" height="280" rx="16"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1120" height="280" fill="url(#background)"/>
+    <path d="M608 0H1120V280H566Z" fill="#102133"/>
+    <path d="M608 0H1120V280H566Z" fill="url(#grid)"/>
+    <path d="M611 0L569 280" stroke="#8aacc9" stroke-opacity=".22"/>
+    <rect x="62" y="66" width="42" height="4" rx="2" fill="#68ebd0"/>
+    <g font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+      <text x="60" y="144" font-size="68" font-weight="700" letter-spacing="-2" fill="#f4f8fe">Can Aral</text>
+      <text x="64" y="189" font-size="25" font-weight="500" fill="#b8cce0">Otomotiv elektroniği ve gömülü sistemler</text>
+    </g>
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M625 86H670L704 120H723M614 120H662L688 146H723M624 193H667L702 158H723M677 231H711L742 200V182M791 181V211L818 238H867M767 98V78L741 52H690M797 98V72L821 48H883" stroke="#51758f" stroke-width="2"/>
+      <path d="M849 128H892L911 109H926M849 154H884L912 182H928" stroke="#68ebd0" stroke-opacity=".6" stroke-width="2"/>
+      <rect x="726" y="100" width="123" height="81" rx="11" fill="#162c42" stroke="#89a8c6" stroke-width="2"/>
+      <rect x="746" y="118" width="83" height="44" rx="6" fill="#101e2e" stroke="#5f8fae"/>
+      <path d="M761 150L776 130H800L814 145M761 139H772M802 151H814" stroke="#6fe6ce" stroke-width="2"/>
+      <path d="M718 118H726M718 132H726M718 146H726M718 160H726M849 118H857M849 132H857M849 146H857M849 160H857M753 92V100M770 92V100M787 92V100M804 92V100M821 92V100M753 181V189M770 181V189M787 181V189M804 181V189M821 181V189" stroke="#89a8c6" stroke-width="2"/>
+      <rect x="925" y="83" width="147" height="114" rx="10" fill="#112337" stroke="#51758f" stroke-width="1.5"/>
+      <path d="M939 111H1058M939 139H1058M939 167H1058M963 97V181M987 97V181M1011 97V181M1035 97V181" stroke="#354f67" stroke-width="1"/>
+      <path d="M939 153H957V122H977V153H993V122H1014V138H1034V113H1047V153H1058" stroke="url(#signal)" stroke-width="3"/>
+    </g>
+    <g fill="#112337" stroke="#72a2c0" stroke-width="2">
+      <circle cx="625" cy="86" r="4"/><circle cx="614" cy="120" r="4"/><circle cx="624" cy="193" r="4"/>
+      <circle cx="677" cy="231" r="4"/><circle cx="867" cy="238" r="4"/>
+      <circle cx="690" cy="52" r="4"/><circle cx="883" cy="48" r="4"/>
+    </g>
+  </g>
+  <rect x=".5" y=".5" width="1119" height="279" rx="15.5" fill="none" stroke="#304c65"/>
+</svg>
